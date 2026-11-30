@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-11-29 injaneity Astra is a superhuman model in the hands of Neon]]
+- [[Other/2026-11-28 0xFitz Wholpin Jellyfin plus the Arr stack and TRaSH Guides]]
 - [[AI Agents & Dev Tools/2026-11-26 mvanhorn Tested 16 agent browser and computer-use tools]]
 - [[AI Agents & Dev Tools/2026-11-26 superalesha Colab G4 launcher for GLM-5.3-Flash Uncensored]]
 - [[AI Agents & Dev Tools/2026-11-24 gabriel1 Bottoms-up plain-English learning prompt]]
