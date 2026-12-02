@@ -2,6 +2,7 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-11-30 thekitze Adversarial Staff+ technical audit prompt]]
 - [[Other/2026-11-29 tarasshyn Own your domain email and drop Google OAuth]]
 - [[AI Agents & Dev Tools/2026-11-29 injaneity Astra is a superhuman model in the hands of Neon]]
 - [[Other/2026-11-28 0xFitz Wholpin Jellyfin plus the Arr stack and TRaSH Guides]]
