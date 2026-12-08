@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-07 Vtrivedy10 research-depth skill to pursue one idea in depth]]
+- [[AI Agents & Dev Tools/2026-12-04 Ibelick extract-taste skill recreates a visual reference's design language]]
 - [[AI Agents & Dev Tools/2026-12-02 coreyganim Unreasonable standards and question-until-sure prompts]]
 - [[AI Agents & Dev Tools/2026-11-30 thekitze Adversarial Staff+ technical audit prompt]]
 - [[Other/2026-11-29 tarasshyn Own your domain email and drop Google OAuth]]

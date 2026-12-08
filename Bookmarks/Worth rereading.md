@@ -2,6 +2,7 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-07 DaveShapi Cognitive offload with fire-and-forget prompts and blinded subagents]]
 - [[Other/2026-12-03 vineerpasam poteto's 12 words that change how you build software]]
 - [[Other/2026-11-28 1kartikkabadi1 Emil Kowalski on why your UI feels cheap]]
 - [[Business & Startups/2026-11-25 gametheorizing Nebius NBIS as the best AI capex risk-reward setup]]
