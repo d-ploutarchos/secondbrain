@@ -2,6 +2,8 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-08 kunchenguid Software factory crash course on agent, human, and repo harnesses]]
+- [[Crypto & Tokenization/2026-12-08 Fiskantes Crypto is on the frontier of post-quantum migration]]
 - [[AI Agents & Dev Tools/2026-12-07 DaveShapi Cognitive offload with fire-and-forget prompts and blinded subagents]]
 - [[Other/2026-12-03 vineerpasam poteto's 12 words that change how you build software]]
 - [[Other/2026-11-28 1kartikkabadi1 Emil Kowalski on why your UI feels cheap]]
