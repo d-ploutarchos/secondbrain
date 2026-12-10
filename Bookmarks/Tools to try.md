@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-08 fofrAI Prompt for a Nano Banana 3 sprite-sheet app]]
+- [[Other/2026-12-09 hippieh0p Prompt to animate Frank Miller's Ronin pages with HappyWan]]
 - [[AI Agents & Dev Tools/2026-12-08 mattshumer_ Vibe Directing agents block out scenes in Blender and generate video variations]]
 - [[AI Agents & Dev Tools/2026-12-07 Vtrivedy10 research-depth skill to pursue one idea in depth]]
 - [[AI Agents & Dev Tools/2026-12-04 Ibelick extract-taste skill recreates a visual reference's design language]]
