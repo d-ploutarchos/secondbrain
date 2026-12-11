@@ -2,6 +2,7 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[Health & Mind/2026-12-11 ftlsid Books that gave a sense there is far more to life]]
 - [[AI Agents & Dev Tools/2026-12-08 kunchenguid Software factory crash course on agent, human, and repo harnesses]]
 - [[Crypto & Tokenization/2026-12-08 Fiskantes Crypto is on the frontier of post-quantum migration]]
 - [[AI Agents & Dev Tools/2026-12-07 DaveShapi Cognitive offload with fire-and-forget prompts and blinded subagents]]
