@@ -2,6 +2,8 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-13 thmslj 30-point checklist before an agent touches ERP or business systems]]
+- [[Health & Mind/2026-12-12 realitymap Bird illusion as the purpose of Buddhist meditation]]
 - [[Health & Mind/2026-12-11 ftlsid Books that gave a sense there is far more to life]]
 - [[AI Agents & Dev Tools/2026-12-08 kunchenguid Software factory crash course on agent, human, and repo harnesses]]
 - [[Crypto & Tokenization/2026-12-08 Fiskantes Crypto is on the frontier of post-quantum migration]]

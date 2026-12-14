@@ -2,6 +2,10 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-13 mattshumer_ Prompt to orchestrate Codex agents that 1000x a game with a blind-judge gauntlet loop]]
+- [[AI Agents & Dev Tools/2026-12-12 poteto Rageprompt swarm instructions and game design vocabulary]]
+- [[AI Agents & Dev Tools/2026-12-11 rennsong Prompt addendum to rethink code written by inexperienced engineers]]
+- [[AI Agents & Dev Tools/2026-12-13 gakonst Make this hit the physical limits of the hardware prompt]]
 - [[AI Agents & Dev Tools/2026-12-08 fofrAI Prompt for a Nano Banana 3 sprite-sheet app]]
 - [[Other/2026-12-09 hippieh0p Prompt to animate Frank Miller's Ronin pages with HappyWan]]
 - [[AI Agents & Dev Tools/2026-12-08 mattshumer_ Vibe Directing agents block out scenes in Blender and generate video variations]]
