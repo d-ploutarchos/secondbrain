@@ -2,6 +2,9 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-14 ericzakariasson Prompt to reinvent a repo's SDLC so coding agents ship without babysitting]]
+- [[AI Agents & Dev Tools/2026-12-13 Dimillian How he starts GPT-6.3 Astra photorealism projects in a custom engine]]
+- [[AI Agents & Dev Tools/2026-12-13 davidsenra Tobi Lutke's cracked-friend 10x speedup ambition prompt]]
 - [[AI Agents & Dev Tools/2026-12-13 mattshumer_ Prompt to orchestrate Codex agents that 1000x a game with a blind-judge gauntlet loop]]
 - [[AI Agents & Dev Tools/2026-12-12 poteto Rageprompt swarm instructions and game design vocabulary]]
 - [[AI Agents & Dev Tools/2026-12-11 rennsong Prompt addendum to rethink code written by inexperienced engineers]]
