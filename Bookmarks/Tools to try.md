@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-15 gakonst Nanocode 1.0 frontier harness for durable agents]]
+- [[AI Agents & Dev Tools/2026-12-15 kunchenguid REAV skill to reverse engineer any video]]
 - [[AI Agents & Dev Tools/2026-12-14 ericzakariasson Prompt to reinvent a repo's SDLC so coding agents ship without babysitting]]
 - [[AI Agents & Dev Tools/2026-12-13 Dimillian How he starts GPT-6.3 Astra photorealism projects in a custom engine]]
 - [[AI Agents & Dev Tools/2026-12-13 davidsenra Tobi Lutke's cracked-friend 10x speedup ambition prompt]]
