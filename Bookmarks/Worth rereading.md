@@ -2,6 +2,7 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[Business & Startups/2026-12-16 dwr Largely agrees with Ramp's company of tomorrow list]]
 - [[Health & Mind/2026-12-15 JohnathanBi UVA reincarnation research interview with Philip Cozzolino]]
 - [[Other/2026-12-14 takimunk Midjourney as aesthetics.db and why declarative image models feel different]]
 - [[AI Agents & Dev Tools/2026-12-13 thmslj 30-point checklist before an agent touches ERP or business systems]]

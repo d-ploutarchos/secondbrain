@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-18 mattshumer_ Prompt to rewrite the request as the best expert in the world would ask it]]
+- [[AI Agents & Dev Tools/2026-12-17 kunchenguid Weekly automation prompt to turn the past 7 days of choices into standing rules]]
 - [[AI Agents & Dev Tools/2026-12-15 gakonst Nanocode 1.0 frontier harness for durable agents]]
 - [[AI Agents & Dev Tools/2026-12-15 kunchenguid REAV skill to reverse engineer any video]]
 - [[AI Agents & Dev Tools/2026-12-14 ericzakariasson Prompt to reinvent a repo's SDLC so coding agents ship without babysitting]]
