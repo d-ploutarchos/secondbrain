@@ -2,6 +2,7 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[Health & Mind/2026-12-19 MPfounder 10-15 minutes of evening restorative stretching for sleep and fat oxidation]]
 - [[Business & Startups/2026-12-16 dwr Largely agrees with Ramp's company of tomorrow list]]
 - [[Health & Mind/2026-12-15 JohnathanBi UVA reincarnation research interview with Philip Cozzolino]]
 - [[Other/2026-12-14 takimunk Midjourney as aesthetics.db and why declarative image models feel different]]

@@ -2,6 +2,9 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-19 EMostaque Swarm prompt to audit your Claude logs for where the agent blocked or ignored you]]
+- [[AI Agents & Dev Tools/2026-12-19 bndrw88 Bob, a 1.35 MB 3D engine for agents that beats Blender at scripted modeling]]
+- [[Other/2026-12-18 Anubhavhing Zero-cost AI influencer pipeline with Higgsfield Soul 2.0, GPT 6.3 Astra and Muse 2]]
 - [[AI Agents & Dev Tools/2026-12-18 mattshumer_ Prompt to rewrite the request as the best expert in the world would ask it]]
 - [[AI Agents & Dev Tools/2026-12-17 kunchenguid Weekly automation prompt to turn the past 7 days of choices into standing rules]]
 - [[AI Agents & Dev Tools/2026-12-15 gakonst Nanocode 1.0 frontier harness for durable agents]]
