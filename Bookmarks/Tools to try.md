@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-21 mitsuhiko Pi Roam walkthrough, Earendil's open-source multiplayer agent platform]]
+- [[Other/2026-12-20 justinplaygame Aura, an open-source Oura-style smart ring down to its circuit boards]]
 - [[AI Agents & Dev Tools/2026-12-19 EMostaque Swarm prompt to audit your Claude logs for where the agent blocked or ignored you]]
 - [[AI Agents & Dev Tools/2026-12-19 bndrw88 Bob, a 1.35 MB 3D engine for agents that beats Blender at scripted modeling]]
 - [[Other/2026-12-18 Anubhavhing Zero-cost AI influencer pipeline with Higgsfield Soul 2.0, GPT 6.3 Astra and Muse 2]]
