@@ -2,6 +2,8 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-22 ibuildthecloud Darren Shepherd on Mitchell Hashimoto's Rex Block SDK as the future of agents]]
+- [[Health & Mind/2026-12-22 maxmarchione Full protocol for not getting sick]]
 - [[Crypto & Tokenization/2026-12-21 AleaResearch Chainlink is finance's agreement layer]]
 - [[Health & Mind/2026-12-19 MPfounder 10-15 minutes of evening restorative stretching for sleep and fat oxidation]]
 - [[Business & Startups/2026-12-16 dwr Largely agrees with Ramp's company of tomorrow list]]

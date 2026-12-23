@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-22 TanayKmr Prompt to tune your workflow for Opus 5.6 from your last 50 sessions]]
+- [[AI Agents & Dev Tools/2026-12-21 marckohlbrugge The Apple Design Award redesign prompt]]
 - [[AI Agents & Dev Tools/2026-12-21 mitsuhiko Pi Roam walkthrough, Earendil's open-source multiplayer agent platform]]
 - [[Other/2026-12-20 justinplaygame Aura, an open-source Oura-style smart ring down to its circuit boards]]
 - [[AI Agents & Dev Tools/2026-12-19 EMostaque Swarm prompt to audit your Claude logs for where the agent blocked or ignored you]]
