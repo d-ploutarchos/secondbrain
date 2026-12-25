@@ -2,6 +2,8 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[Business & Startups/2026-12-24 sensei_prek a16z and YC requests for startups for 2027]]
+- [[Health & Mind/2026-12-23 chrislakin Holiday homework, find the top 3 areas where you're the bird in the cage]]
 - [[AI Agents & Dev Tools/2026-12-22 ibuildthecloud Darren Shepherd on Mitchell Hashimoto's Rex Block SDK as the future of agents]]
 - [[Health & Mind/2026-12-22 maxmarchione Full protocol for not getting sick]]
 - [[Crypto & Tokenization/2026-12-21 AleaResearch Chainlink is finance's agreement layer]]
