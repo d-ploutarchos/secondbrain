@@ -2,6 +2,10 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-26 markomarinovic Six read-only prompts for finding hidden failure modes in a codebase]]
+- [[AI Agents & Dev Tools/2026-12-27 vineerpasam Words Lauren Tan uses with her AI agents]]
+- [[AI Agents & Dev Tools/2026-12-26 RhysSullivan Swarming by spawning many DeepSeek agents to research how a problem was solved]]
+- [[Health & Mind/2026-12-26 sagelovebarsss 1-minute morning mobility drill in a half-kneeling position]]
 - [[AI Agents & Dev Tools/2026-12-23 daniel_mac8 Prompt to compare Boris Cherny's Claude Code thread with your own history]]
 - [[AI Agents & Dev Tools/2026-12-24 theo Prompts to improve a codebase while Claude limits are reset and doubled]]
 - [[AI Agents & Dev Tools/2026-12-22 TanayKmr Prompt to tune your workflow for Opus 5.6 from your last 50 sessions]]

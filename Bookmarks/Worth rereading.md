@@ -2,6 +2,15 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-26 0xCodez Lauren Tan's 5-layer software factory setup and 10 GitHub repos]]
+- [[AI Agents & Dev Tools/2026-12-26 badlogicgames Mario Zechner recommends End Of An Era on agents ending hand-written software]]
+- [[AI Agents & Dev Tools/2026-12-27 gakonst Liquid software as the read for understanding Pi Roam or Rex Blocks]]
+- [[AI Agents & Dev Tools/2026-12-25 wuweiweiwu Testing is why 165 coding agents felt slower than 24]]
+- [[Business & Startups/2026-12-27 awilkinson From Billionaire, To Broke essay on paper wealth and the outer scorecard]]
+- [[Business & Startups/2026-12-26 drydenwtbrown Biggest opportunities in 2027 given AI progress]]
+- [[Health & Mind/2026-12-26 RomelloDuke The only 3-day full body program he writes anymore]]
+- [[Health & Mind/2026-12-25 ftlsid How the mind motivates action and why goals create mental noise]]
+- [[Health & Mind/2026-12-24 nicbstme AGI nihilism, when models one-shot work you spent days on]]
 - [[Business & Startups/2026-12-24 sensei_prek a16z and YC requests for startups for 2027]]
 - [[Health & Mind/2026-12-23 chrislakin Holiday homework, find the top 3 areas where you're the bird in the cage]]
 - [[AI Agents & Dev Tools/2026-12-22 ibuildthecloud Darren Shepherd on Mitchell Hashimoto's Rex Block SDK as the future of agents]]
