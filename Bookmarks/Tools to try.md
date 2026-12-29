@@ -2,6 +2,7 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-27 monokern One master prompt combining Theo's ten codebase improvement prompts]]
 - [[AI Agents & Dev Tools/2026-12-26 markomarinovic Six read-only prompts for finding hidden failure modes in a codebase]]
 - [[AI Agents & Dev Tools/2026-12-27 vineerpasam Words Lauren Tan uses with her AI agents]]
 - [[AI Agents & Dev Tools/2026-12-26 RhysSullivan Swarming by spawning many DeepSeek agents to research how a problem was solved]]
