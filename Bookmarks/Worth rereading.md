@@ -2,6 +2,9 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-29 poteto Collaborative Grok Build Projects with independent reviewers and one merge queue]]
+- [[AI Agents & Dev Tools/2026-12-29 TinoWening Software factory on Pi-Roam that organizes agents like a company]]
+- [[Health & Mind/2026-12-29 marty Three ambitious yearly goals and the first one or two hours of each day]]
 - [[AI Agents & Dev Tools/2026-12-26 0xCodez Lauren Tan's 5-layer software factory setup and 10 GitHub repos]]
 - [[AI Agents & Dev Tools/2026-12-26 badlogicgames Mario Zechner recommends End Of An Era on agents ending hand-written software]]
 - [[AI Agents & Dev Tools/2026-12-27 gakonst Liquid software as the read for understanding Pi Roam or Rex Blocks]]
