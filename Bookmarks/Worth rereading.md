@@ -2,6 +2,7 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[AI Agents & Dev Tools/2026-12-30 steveruizok Get AI-generated code working, then modularize and rewrite behind tested interfaces]]
 - [[AI Agents & Dev Tools/2026-12-29 poteto Collaborative Grok Build Projects with independent reviewers and one merge queue]]
 - [[AI Agents & Dev Tools/2026-12-29 TinoWening Software factory on Pi-Roam that organizes agents like a company]]
 - [[Health & Mind/2026-12-29 marty Three ambitious yearly goals and the first one or two hours of each day]]
