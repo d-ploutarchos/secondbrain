@@ -2,6 +2,8 @@
 
 High-value posts worth revisiting for lasting insights.
 
+- [[Health & Mind/2026-12-30 paulsaladinomd Paul Saladino's food, training, sleep and lab routine for staying lean]]
+- [[Health & Mind/2026-12-30 scotti_brooks Ten questions to record your kids answering every New Year's Eve]]
 - [[AI Agents & Dev Tools/2026-12-30 steveruizok Get AI-generated code working, then modularize and rewrite behind tested interfaces]]
 - [[AI Agents & Dev Tools/2026-12-29 poteto Collaborative Grok Build Projects with independent reviewers and one merge queue]]
 - [[AI Agents & Dev Tools/2026-12-29 TinoWening Software factory on Pi-Roam that organizes agents like a company]]

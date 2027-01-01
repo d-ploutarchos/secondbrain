@@ -2,6 +2,8 @@
 
 Software, techniques, and practical tools to explore.
 
+- [[AI Agents & Dev Tools/2026-12-30 jjeremycai Build your own agent platform based on Tempo Pyramid and Claude Projects]]
+- [[AI Agents & Dev Tools/2026-12-31 poteto Prompt asking an agent how confident it is in its recommendations]]
 - [[AI Agents & Dev Tools/2026-12-30 dwr kin, an open-source CLI for rigorous family tree research with AI agents]]
 - [[AI Agents & Dev Tools/2026-12-29 szw666888 Seven steps to an overnight software factory based on Lauren Tan's setup]]
 - [[AI Agents & Dev Tools/2026-12-27 monokern One master prompt combining Theo's ten codebase improvement prompts]]
